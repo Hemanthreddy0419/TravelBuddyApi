@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TravelBuddy</string>
+    <string name="title_about">About</string>
+    <string name="title_detail_fallback">Guide</string>
+
+    <!-- List screen -->
+    <string name="main_subtitle">Meet local guides. Tap one to see the details.</string>
+    <string name="last_viewed_none">You haven\'t opened a guide yet</string>
+    <string name="last_viewed_format">Last viewed: %1$s</string>
+    <string name="menu_more">More options</string>
+    <string name="menu_about">About</string>
+
+    <!-- Loading and error states -->
+    <string name="loading_message">Loading guides…</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="action_retry">Try again</string>
+    <string name="error_no_internet">No internet connection. Check your network (or turn off airplane mode) and try again.</string>
+    <string name="error_server">The server had a problem (error %1$d). Please try again later.</string>
+    <string name="error_unexpected_data">The data from the server could not be read. Please try again later.</string>
+    <string name="error_empty">The server returned no guides.</string>
+
+    <!-- Shared -->
+    <string name="navigate_back">Back</string>
+    <string name="not_available">Not available</string>
+
+    <!-- Detail screen -->
+    <string name="label_location">Location</string>
+    <string name="label_city">City</string>
+    <string name="label_address">Address</string>
+    <string name="label_coordinates">Coordinates</string>
+    <string name="label_contact">Contact</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_email">Email</string>
+    <string name="label_website">Website</string>
+    <string name="label_about_guide">About this guide</string>
+    <string name="label_company">Works with</string>
+    <string name="coordinates_format">%1$.4f, %2$.4f</string>
+    <string name="action_call">Call</string>
+    <string name="action_email">Email</string>
+    <string name="action_open_map">Open map</string>
+    <string name="action_open_web">Website</string>
+    <string name="action_share">Share</string>
+    <string name="favourite_add">Save to favourites</string>
+    <string name="favourite_remove">Saved</string>
+    <string name="share_text_format">Meet %1$s, a local guide in %2$s!\nContact: %3$s</string>
+    <string name="share_chooser_title">Share guide via</string>
+    <string name="error_no_guide">This guide could not be found</string>
+    <string name="error_no_app">No app found to handle this action</string>
+
+    <!-- About screen -->
+    <string name="about_version">Version 3.0 · live data from JSONPlaceholder</string>
+    <string name="about_body">TravelBuddy is a small travel inspiration app built as a learning project for Android. It is written in Jetpack Compose with Material 3, uses Navigation Compose to move between screens, and loads real data from the free JSONPlaceholder API using Retrofit and Kotlin coroutines.</string>
+    <string name="about_support_heading">Need help?</string>
+    <string name="action_call_support">Call support</string>
+    <string name="action_email_feedback">Send feedback</string>
+    <string name="support_phone">tel:+911234567890</string>
+    <string name="support_email">mailto:feedback@travelbuddy.example</string>
+    <string name="feedback_subject">TravelBuddy feedback</string>
+</resources>
